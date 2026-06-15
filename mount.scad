@@ -1,8 +1,8 @@
 // Our own desired values
 
-lcd_margin      = 6.0;  // how far out from LCD is the bevel?
+lcd_margin      = 6.5;  // how far out from LCD is the bevel?
 shell_thickness = 1.5;  // outer shell thickness of cover
-slop            = 0.3;  // apply this much Minkowski summed cube
+slop            = 0.4;  // apply this much Minkowski summed cube
 
 
 // Measured values (or values provided by Waveshare technical drawing)
@@ -14,12 +14,12 @@ pcb_tab_width  = 14.6;   // width of the bottom-most tab on the PCB
 pcb_tab2_width =  7.1;   // width of the zig-zag top tab on the PCB
 pcb_thickness  =  1.65;  // thickness of just the PCB board itself
 
-pcb_post_diameter =  3.5;  // outer diameter of screw post holes
+pcb_post_diameter =  3.6;  // outer diameter of screw post holes
 pcb_post_hdist    = 30;    // outer horizontal distance between posts
 pcb_post_vdist    = 22;    // outer vertical distance between posts
 pcb_jst_length    = 20;    // JST header horizontal size
-pcb_jst_width     =  7.8;  // JST header vertical size (total)
-pcb_jst_top_width =  6;    // JST header vertical size (just the top)
+pcb_jst_width     =  8;    // JST header vertical size (total)
+pcb_jst_top_width =  7;    // JST header vertical size (just the top)
 jst_male_width    = 18.8;  // width of the male JST plug (approx)
 
 lcd_diameter  = 35.7;  // horizontal diameter of LCD circle
@@ -29,9 +29,9 @@ lcd_tab_width = 13.3;  // width of the bottom-most tab on the LCD
 total_pcb_thickness    = 3.85;  // between screen face and PCB back
 total_comp_thickness   = 5.2;   // between screen face and highest component
 total_jst_thickness    = 9.45;  // between screen face and JST header top
-total_jst_shoulder_thickness = 6.85;  // to "shoulder" of JST header (approx)
+total_jst_shoulder_thickness = 8.5;  // to "shoulder" of JST header (approx)
 total_jst_male_height  = 8.4;   // between screen face and JST male plug top
-total_post_thickness   = 6.85;  // between screen face and post top
+total_post_thickness   = 6.9;   // between screen face and post top
 
 // Various derived values
 outer_diameter   = pcb_diameter + ((lcd_margin - shell_thickness) * 2);
