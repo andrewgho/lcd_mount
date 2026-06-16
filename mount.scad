@@ -1,12 +1,9 @@
 // Our own desired values
-
 lcd_margin      = 6.5;  // how far out from LCD is the bevel?
 shell_thickness = 1.5;  // outer shell thickness of cover
 slop            = 0.4;  // apply this much Minkowski summed cube
 
-
 // Measured values (or values provided by Waveshare technical drawing)
-
 pcb_diameter   = 37.4;   // horizontal diameter of PCB circle
 pcb_height2    = 40.85;  // total PCB height (longest dimension with both tabs)
 pcb_height     = 40.40;  // claimed total PCB height (skips zig-zag top tab)
@@ -16,7 +13,7 @@ pcb_thickness  =  1.65;  // thickness of just the PCB board itself
 
 pcb_post_diameter =  3.6;  // outer diameter of screw post holes
 pcb_post_hdist    = 30;    // outer horizontal distance between posts
-pcb_post_vdist    = 22;    // outer vertical distance between posts
+pcb_post_vdist    = 22.2;  // outer vertical distance between posts
 pcb_jst_length    = 20;    // JST header horizontal size
 pcb_jst_width     =  8;    // JST header vertical size (total)
 pcb_jst_top_width =  7;    // JST header vertical size (just the top)
@@ -48,7 +45,6 @@ lcd_thickness    = total_pcb_thickness - pcb_thickness;
 pcb_outer_height = total_jst_male_height - lcd_thickness + shell_thickness;
 comp_height      = total_comp_thickness - total_pcb_thickness;
 jst_male_height  = total_jst_male_height - total_pcb_thickness;
-
 
 // OpenSCAD temporary rendering parameters
 e = 0.1;
