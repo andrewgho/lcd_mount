@@ -190,12 +190,12 @@ module mount_top() {
     translate([0, 0, internal_height - e]) {
       // This interior cutout is just a tapered cylinder
       cylinder(d1 = lcd_visible_diameter - e2,
-               d2 = lcd_visible_diameter + (shell_thickness * 2) + e2,
+               d2 = lcd_visible_diameter + shell_thickness + e2,
                h = shell_thickness + e2);
     }
     // Cut away outer bezel chamfer
     translate([0, 0, cover_height - chamfer - e]) {
-      // Cutout is a ring with an angled ring cut out of it
+      // Cutout is a ring with another angled ring cut out of it
       difference() {
         cylinder(d = cover_od + e2, h = chamfer + e2);
         translate([0, 0, -e]) {
@@ -222,4 +222,5 @@ module printable_view() {
   translate([-(outer_diameter / 2) - 2, 0, pcb_outer_height - pcb_thickness]) mount_bottom();
 }
 
+//exploded_view();
 printable_view();
